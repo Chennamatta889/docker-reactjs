@@ -1,6 +1,7 @@
 # Simple React
 
 Sample React.js application for the Docker environment.
+Hello Team
 
 ## Getting Started
 ![Screen Shopt](images/screenshot.png?raw=true "Screen Shot")
